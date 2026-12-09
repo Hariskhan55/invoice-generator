@@ -1,0 +1,24 @@
+cat > .gitignore <<'EOF'
+# Python virtual environment
+/invoice_generator/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+*.sqlite3
+instance/
+
+# Environment variables and secrets
+.env
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+EOF
